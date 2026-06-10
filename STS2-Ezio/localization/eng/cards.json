@@ -1,0 +1,20 @@
+{
+    "STS2_EZIO_CARD_ACTING_IN_THE_DARK.title": "Acting in the Dark",
+    "STS2_EZIO_CARD_ACTING_IN_THE_DARK.description": "Deal {Damage:diff()} damage.",
+    "STS2_EZIO_CARD_SERVE_THE_LIGHT.title": "Serve the Light",
+    "STS2_EZIO_CARD_SERVE_THE_LIGHT.description": "Gain {Block:diff()} Block.\nApply 1 [gold]White Robe Focus[/gold] to the enemy with the highest attack intent.\nGain 1 [gold]Fighting Memory[/gold].\nAdd 1 [gold]Counter Kill[/gold] to your hand.",
+    "STS2_EZIO_CARD_COUNTER_KILL.title": "Counter Kill",
+    "STS2_EZIO_CARD_COUNTER_KILL.description": "Deal {Damage:diff()} damage.\nReturn to the [gold]Ezio Deck[/gold] after being played.\nIf this card is [gold]Exhausted[/gold], remove it and add a copy to the [gold]Ezio Deck[/gold].",
+    "STS2_EZIO_CARD_BRANDING_ENEMY_PICK_CARD.title": "Branding Target",
+    "STS2_EZIO_CARD_BRANDING_ENEMY_PICK_CARD.description": "Select this card to choose this enemy for [gold]When Faith Is Branded[/gold].",
+    "STS2_EZIO_CARD_ARROWOF_FAITH.title": "Unified Arrow",
+    "STS2_EZIO_CARD_ARROWOF_FAITH.description": "Deal {Damage:diff()} damage.\nIf the target is at or below [gold]50%[/gold] HP, deal [gold]50%[/gold] more.",
+    "STS2_EZIO_CARD_EDGEOF_FAITH.title": "Unified Blade",
+    "STS2_EZIO_CARD_EDGEOF_FAITH.description": "Deal {Damage:diff()} damage.\nIf the target is at or above [gold]50%[/gold] HP, deal [gold]50%[/gold] more",
+    "STS2_EZIO_CARD_DEATH_IS_NOT_CRUEL.title": "Death Is Not Cruel",
+    "STS2_EZIO_CARD_DEATH_IS_NOT_CRUEL.description": "Deal {Damage:diff()} damage.",
+    "STS2_EZIO_CARD_VANISHING_STRIKE.title": "Vanishing Strike",
+    "STS2_EZIO_CARD_VANISHING_STRIKE.description": "Deal {Damage:diff()} damage.",
+    "STS2_EZIO_CARD_ASSASSINATION_FORM.title": "Assassination Form",
+    "STS2_EZIO_CARD_ASSASSINATION_FORM.description": "Gain [blue]1[/blue] [gold]Buffer[/gold].\nGain [blue]1[/blue] [gold]Stealth Assassination[/gold].\nAfter you take attack damage, if your HP is below [gold]30%[/gold], gain [blue]1[/blue] [gold]Buffer[/gold] and [blue]1[/blue] [gold]Stealth Assassination[/gold] ([blue]once[/blue] per turn)."
+}

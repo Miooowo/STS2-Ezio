@@ -1,0 +1,7 @@
+{
+    "STS2_EZIO_CARDPILE_EZIO_DECK.title": "Ezio Deck",
+    "STS2_EZIO_CARDPILE_EZIO_DECK.description": "Stores Ezio's generated and recurring special combat cards.",
+    "STS2_EZIO_CARDPILE_EZIO_DECK.empty": "The Ezio Deck is empty.",
+    "SYNC_RATE.title": "Sync",
+    "SYNC_RATE.description": "After playing a card with [gold]Assassination[/gold]: [gold]+5%[/gold].\nWhen [gold]Counter Kill[/gold] hits an enemy with [gold]White Robe Focus[/gold]: [gold]+5%[/gold].\nKilling your attack target: [gold]+10%[/gold]."
+}

@@ -1,0 +1,37 @@
+[gd_scene load_steps=3 format=3 uid="uid://8yp5ugrf6vy7"]
+
+[ext_resource type="SpineSkeletonDataResource" uid="uid://dqx3nn0ph46b6" path="res://spine/new_spine_skeleton_data_resource.tres" id="1_kv8a3"]
+[ext_resource type="Script" uid="uid://c8h4w2oae0io1" path="res://STS2-EzioCode/Character/EzioCreatureVisuals.cs" id="2_ezio_vis"]
+
+[node name="EzioCharacter" type="Node2D"]
+script = ExtResource("2_ezio_vis")
+
+[node name="Visuals" type="SpineSprite" parent="."]
+skeleton_data_res = ExtResource("1_kv8a3")
+preview_skin = "Default"
+preview_animation = "-- Empty --"
+preview_frame = false
+preview_time = 0.0
+unique_name_in_owner = true
+position = Vector2(-8.95, -13.02)
+scale = Vector2(-1, 1)
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -142.0
+offset_top = -337.0
+offset_right = 136.55652
+offset_bottom = 35.99994
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -165)
+
+[node name="TalkPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(1, -220)

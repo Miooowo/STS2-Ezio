@@ -1,0 +1,9 @@
+{
+    "STS2_EZIO_CARDPILE_EZIO_DECK.title": "艾吉奥牌堆",
+    "STS2_EZIO_CARDPILE_EZIO_DECK.description": "存放艾吉奥战斗中生成与循环使用的特殊卡牌。",
+    "STS2_EZIO_CARDPILE_EZIO_DECK.empty": "艾吉奥牌堆为空。",
+    "SYNC_RATE.title": "同步率",
+    "SYNC_RATE.description": "打出带有[gold]刺杀[/gold]的卡牌后[gold]+5%[/gold]。\n[gold]反制击杀[/gold]命中带[gold]白袍焦点[/gold]的敌人时[gold]+5%[/gold]。\n击杀本次攻击目标后[gold]+10%[/gold]。",
+    "BRANDING_OF_FAITH.title": "信仰烙下之时",
+    "BRANDING_OF_FAITH.description": "选择1个敌方目标，对其释放[gold]箭矢同心[/gold]或[gold]锋刃同心[/gold]，一共3次，最后对该目标释放[gold]死亡并非残酷[/gold]。"
+}

@@ -1,0 +1,16 @@
+[remap]
+
+importer="spine.atlas"
+type="SpineAtlasResource"
+uid="uid://csqui2mrfbr6i"
+path="res://.godot/imported/312301_ajaadtl_fight.atlas-1b3f9182da10d05f6913921df86d92da.spatlas"
+
+[deps]
+
+source_file="res://spine/312301_ajaadtl_fight.atlas"
+dest_files=["res://.godot/imported/312301_ajaadtl_fight.atlas-1b3f9182da10d05f6913921df86d92da.spatlas"]
+
+[params]
+
+normal_map_prefix="n"
+specular_map_prefix="s"

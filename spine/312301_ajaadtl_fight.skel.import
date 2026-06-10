@@ -1,0 +1,14 @@
+[remap]
+
+importer="spine.skel"
+type="SpineSkeletonFileResource"
+uid="uid://8bejakkmw17j"
+path="res://.godot/imported/312301_ajaadtl_fight.skel-95d79120d59e163bababd954675b58b6.spskel"
+
+[deps]
+
+source_file="res://spine/312301_ajaadtl_fight.skel"
+dest_files=["res://.godot/imported/312301_ajaadtl_fight.skel-95d79120d59e163bababd954675b58b6.spskel"]
+
+[params]
+

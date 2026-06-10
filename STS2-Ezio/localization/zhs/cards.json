@@ -1,0 +1,20 @@
+{
+    "STS2_EZIO_CARD_ACTING_IN_THE_DARK.title": "行于黑暗",
+    "STS2_EZIO_CARD_ACTING_IN_THE_DARK.description": "造成 {Damage:diff()} 点伤害。",
+    "STS2_EZIO_CARD_SERVE_THE_LIGHT.title": "侍奉光明",
+    "STS2_EZIO_CARD_SERVE_THE_LIGHT.description": "获得{Block:diff()}点格挡。\n对攻击意图最高的敌人施加1层[gold]白袍焦点[/gold]。\n获得1层[gold]格斗记忆[/gold]。\n将1张[gold]反制击杀[/gold]加入[gold]艾吉奥牌堆[/gold]。",
+    "STS2_EZIO_CARD_COUNTER_KILL.title": "反制击杀",
+    "STS2_EZIO_CARD_COUNTER_KILL.description": "造成 {Damage:diff()} 点伤害。\n打出后回到[gold]艾吉奥牌堆[/gold]。\n若此牌被[gold]消耗[/gold]，则改为移除并将1张复制品置入[gold]艾吉奥牌堆[/gold]。",
+    "STS2_EZIO_CARD_BRANDING_ENEMY_PICK_CARD.title": "烙痕目标",
+    "STS2_EZIO_CARD_BRANDING_ENEMY_PICK_CARD.description": "选择此牌以在[gold]信仰烙下之时[/gold]中指定该敌人。",
+    "STS2_EZIO_CARD_ARROWOF_FAITH.title": "箭矢同心",
+    "STS2_EZIO_CARD_ARROWOF_FAITH.description": "造成 {Damage:diff()} 点伤害。\n若目标当前生命不高于[gold]50%[/gold]，额外造成[gold]50%[/gold]伤害。",
+    "STS2_EZIO_CARD_EDGEOF_FAITH.title": "锋刃同心",
+    "STS2_EZIO_CARD_EDGEOF_FAITH.description": "造成 {Damage:diff()} 点伤害。\n若目标当前生命不低于[gold]50%[/gold]，额外造成[gold]50%[/gold]伤害。",
+    "STS2_EZIO_CARD_DEATH_IS_NOT_CRUEL.title": "死亡并非残酷",
+    "STS2_EZIO_CARD_DEATH_IS_NOT_CRUEL.description": "造成 {Damage:diff()} 点伤害。",
+    "STS2_EZIO_CARD_VANISHING_STRIKE.title": "消逝一击",
+    "STS2_EZIO_CARD_VANISHING_STRIKE.description": "造成 {Damage:diff()} 点伤害。",
+    "STS2_EZIO_CARD_ASSASSINATION_FORM.title": "刺杀形态",
+    "STS2_EZIO_CARD_ASSASSINATION_FORM.description": "获得 [blue]1[/blue] 层[gold]缓冲[/gold]。\n获得 [blue]1[/blue] 层[gold]潜行暗杀[/gold]。\n受到攻击后，若自身生命低于 [gold]30%[/gold]，再获得 [blue]1[/blue] 层[gold]缓冲[/gold]与 [blue]1[/blue] 层[gold]潜行暗杀[/gold]（每回合最多 [blue]1[/blue] 次）。"
+}

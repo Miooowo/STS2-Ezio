@@ -1,0 +1,7 @@
+{
+    "STS2_EZIO_EPOCH_EZIO_CHARACTER_UNLOCK.title": "Assassin Revealed",
+    "STS2_EZIO_EPOCH_EZIO_CHARACTER_UNLOCK.description": "After a completed run, the wait answers back. Ezio is now unlocked as a playable character.",
+    "STS2_EZIO_EPOCH_EZIO_CHARACTER_UNLOCK.unlock": "[gold]Ezio[/gold] is <READY>!",
+    "STS2_EZIO_EPOCH_EZIO_CHARACTER_UNLOCK.unlockInfo": "Unlock after completing a run as Defect.",
+    "STS2_EZIO_EPOCH_EZIO_CHARACTER_UNLOCK.unlockText": "Character unlocked: [gold]Ezio[/gold]"
+}
