@@ -16,5 +16,7 @@
     "STS2_EZIO_CARD_VANISHING_STRIKE.title": "Vanishing Strike",
     "STS2_EZIO_CARD_VANISHING_STRIKE.description": "Deal {Damage:diff()} damage.",
     "STS2_EZIO_CARD_ASSASSINATION_FORM.title": "Assassination Form",
-    "STS2_EZIO_CARD_ASSASSINATION_FORM.description": "Gain [blue]1[/blue] [gold]Buffer[/gold].\nGain [blue]1[/blue] [gold]Stealth Assassination[/gold].\nAfter you take attack damage, if your HP is below [gold]30%[/gold], gain [blue]1[/blue] [gold]Buffer[/gold] and [blue]1[/blue] [gold]Stealth Assassination[/gold] ([blue]once[/blue] per turn)."
+    "STS2_EZIO_CARD_ASSASSINATION_FORM.description": "Gain [blue]1[/blue] [gold]Buffer[/gold].\nGain [blue]1[/blue] [gold]Stealth Assassination[/gold].\nAfter you take attack damage, if your HP is below [gold]30%[/gold], gain [blue]1[/blue] [gold]Buffer[/gold] and [blue]1[/blue] [gold]Stealth Assassination[/gold] ([blue]once[/blue] per turn).",
+    "STS2_EZIO_CARD_LEAP_OF_FAITH.title": "Leap of Faith",
+    "STS2_EZIO_CARD_LEAP_OF_FAITH.description": "Gain [blue]1[/blue] [gold]Buffer[/gold].\nGain [blue]1[/blue] [gold]Hidden[/gold].\n[gold]Exhaust[/gold]."
 }

@@ -23,5 +23,9 @@
     "STS2_EZIO_POWER_STEALTH_ASSASSINATION_POWER.title": "潜行暗杀",
     "STS2_EZIO_POWER_STEALTH_ASSASSINATION_POWER.description": "你造成的伤害每层提高[gold]30%[/gold]。受到来自敌人的攻击伤害每层减少[gold]40%[/gold]（会在敌人攻击意图上显示）。\n敌人回合结束时失去[blue]1[/blue]层。",
     "STS2_EZIO_POWER_ASSASSINATION_FORM_POWER.title": "刺杀形态",
-    "STS2_EZIO_POWER_ASSASSINATION_FORM_POWER.description": "受到攻击后，若生命低于[gold]30%[/gold]，获得[blue]1[/blue]层[gold]缓冲[/gold]与[blue]1[/blue]层[gold]潜行暗杀[/gold]（每回合最多[blue]1[/blue]次）。"
+    "STS2_EZIO_POWER_ASSASSINATION_FORM_POWER.description": "受到攻击后，若生命低于[gold]30%[/gold]，获得[blue]1[/blue]层[gold]缓冲[/gold]与[blue]1[/blue]层[gold]潜行暗杀[/gold]（每回合最多[blue]1[/blue]次）。",
+    "STS2_EZIO_POWER_STEALTH_POWER.title": "潜行",
+    "STS2_EZIO_POWER_STEALTH_POWER.description": "每层使你受到的敌方伤害减少[gold]25%[/gold]。\n当层数达到[blue]10[/blue]时，消耗[blue]10[/blue]层并获得[blue]1[/blue]层[gold]隐匿[/gold]。",
+    "STS2_EZIO_POWER_HIDDEN_POWER.title": "隐匿",
+    "STS2_EZIO_POWER_HIDDEN_POWER.description": "本回合中，所有敌人对你造成的伤害降低[gold]100%[/gold]。回合结束时移除。"
 }

@@ -16,5 +16,7 @@
     "STS2_EZIO_CARD_VANISHING_STRIKE.title": "消逝一击",
     "STS2_EZIO_CARD_VANISHING_STRIKE.description": "造成 {Damage:diff()} 点伤害。",
     "STS2_EZIO_CARD_ASSASSINATION_FORM.title": "刺杀形态",
-    "STS2_EZIO_CARD_ASSASSINATION_FORM.description": "获得 [blue]1[/blue] 层[gold]缓冲[/gold]。\n获得 [blue]1[/blue] 层[gold]潜行暗杀[/gold]。\n受到攻击后，若自身生命低于 [gold]30%[/gold]，再获得 [blue]1[/blue] 层[gold]缓冲[/gold]与 [blue]1[/blue] 层[gold]潜行暗杀[/gold]（每回合最多 [blue]1[/blue] 次）。"
+    "STS2_EZIO_CARD_ASSASSINATION_FORM.description": "获得 [blue]1[/blue] 层[gold]缓冲[/gold]。\n获得 [blue]1[/blue] 层[gold]潜行暗杀[/gold]。\n受到攻击后，若自身生命低于 [gold]30%[/gold]，再获得 [blue]1[/blue] 层[gold]缓冲[/gold]与 [blue]1[/blue] 层[gold]潜行暗杀[/gold]（每回合最多 [blue]1[/blue] 次）。",
+    "STS2_EZIO_CARD_LEAP_OF_FAITH.title": "信仰之跃",
+    "STS2_EZIO_CARD_LEAP_OF_FAITH.description": "获得 [blue]1[/blue] 层[gold]缓冲[/gold]。\n获得 [blue]1[/blue] 层[gold]隐匿[/gold]。\n[gold]消耗[/gold]。"
 }
