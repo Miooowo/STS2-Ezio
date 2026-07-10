@@ -23,5 +23,9 @@
     "STS2_EZIO_POWER_STEALTH_ASSASSINATION_POWER.title": "Stealth Assassination",
     "STS2_EZIO_POWER_STEALTH_ASSASSINATION_POWER.description": "Damage you deal is increased by [gold]30%[/gold] per stack. Attack damage you take from enemies is reduced by [gold]40%[/gold] per stack (shown on enemy attack intents).\nLose [blue]1[/blue] stack at the end of the enemy turn.",
     "STS2_EZIO_POWER_ASSASSINATION_FORM_POWER.title": "Assassination Form",
-    "STS2_EZIO_POWER_ASSASSINATION_FORM_POWER.description": "After you take attack damage, if your HP is below [gold]30%[/gold], gain [blue]1[/blue] [gold]Buffer[/gold] and [blue]1[/blue] [gold]Stealth Assassination[/gold] ([blue]once[/blue] per turn)."
+    "STS2_EZIO_POWER_ASSASSINATION_FORM_POWER.description": "After you take attack damage, if your HP is below [gold]30%[/gold], gain [blue]1[/blue] [gold]Buffer[/gold] and [blue]1[/blue] [gold]Stealth Assassination[/gold] ([blue]once[/blue] per turn).",
+    "STS2_EZIO_POWER_STEALTH_POWER.title": "Stealth",
+    "STS2_EZIO_POWER_STEALTH_POWER.description": "Each stack reduces damage you take from enemies by [gold]25%[/gold].\nWhen this reaches [blue]10[/blue] stacks, consume [blue]10[/blue] stacks and gain [blue]1[/blue] [gold]Hidden[/gold].",
+    "STS2_EZIO_POWER_HIDDEN_POWER.title": "Hidden",
+    "STS2_EZIO_POWER_HIDDEN_POWER.description": "This turn, all enemies deal [gold]100%[/gold] less damage to you. Removed at end of turn."
 }
